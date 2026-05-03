@@ -1,0 +1,12 @@
+.env
+*.log
+__pycache__/
+*.pyc
+logs/
+databases/*.db
+models/*.pkl
+models/*.pt
+.DS_Store
+venv/
+.venv/
+helios.pid
